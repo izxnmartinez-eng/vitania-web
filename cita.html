@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Solicita una cita en Clínica Vitania eligiendo especialidad y fecha preferida. Formulario de demostración de un proyecto académico.">
+  <title>Pedir cita · Clínica Vitania</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="topbar">
+    <span>VALENCIA · AVENIDA DEL PUERTO, 148</span>
+    <span>L–V 8:00–21:00 · S 9:00–14:00</span>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="" width="50" height="50">
+      <span>Vitania<small>CLÍNICA MÉDICA</small></span>
+    </a>
+    <button class="menu" aria-expanded="false" aria-controls="navegacion" hidden>Menú</button>
+    <nav id="navegacion" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="especialidades.html">Especialidades</a>
+        <a href="equipo.html">Cuadro médico</a>
+        <a href="diagnostico.html">Diagnóstico</a>
+        <a href="contacto.html">Contacto</a>
+        <a class="button small" href="cita.html">Pedir cita</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <section class="page-intro wrap">
+      <p class="eyebrow">TU PRÓXIMA VISITA</p>
+      <h1>Empecemos<br>por conocernos.</h1>
+      <p class="lead">Elige una especialidad y una fecha preferida.</p>
+    </section>
+
+    <section class="wrap form-layout section">
+
+      <aside>
+        <h2>Una atención cercana</h2>
+        <p>Lunes a viernes<br>8:00–21:00</p>
+        <p>Sábados<br>9:00–14:00</p>
+        <p>¿Prefieres hablar?<br><a href="tel:+34963000000">963 00 00 00</a></p>
+        <div class="notice">
+          <strong>Formulario de demostración</strong>
+          <p>No se envían ni guardan datos. Usa datos ficticios. No se reserva una cita real.</p>
+        </div>
+      </aside>
+
+      <form id="cita-form">
+        <div class="form-grid">
+          <div>
+            <label for="nombre">Nombre y apellidos</label>
+            <input id="nombre" name="nombre" autocomplete="name" required minlength="3" maxlength="100">
+          </div>
+          <div>
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" name="telefono" type="tel" autocomplete="tel" required
+                   pattern="[+0-9 ()-]{9,20}"
+                   title="Entre 9 y 20 caracteres: números, espacios, paréntesis, + o guiones">
+          </div>
+          <div>
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="especialidad">Especialidad</label>
+            <select id="especialidad" name="especialidad" required>
+              <option value="">Selecciona una especialidad</option>
+              <option>Medicina de familia</option>
+              <option>Pediatría</option>
+              <option>Traumatología</option>
+              <option>Dermatología</option>
+              <option>Ginecología</option>
+              <option>Cardiología</option>
+              <option>Otorrinolaringología</option>
+              <option>Oftalmología</option>
+              <option>Urología</option>
+              <option>Endocrinología</option>
+              <option>Digestivo</option>
+              <option>Neurología</option>
+              <option>Diagnóstico por imagen</option>
+              <option>Fisioterapia y rehabilitación</option>
+            </select>
+          </div>
+          <div>
+            <label for="fecha">Fecha preferida</label>
+            <input id="fecha" name="fecha" type="date" required>
+          </div>
+        </div>
+
+        <label class="check">
+          <input id="acepto" type="checkbox" required>
+          <span>He leído la <a href="privacidad.html">información de privacidad</a> y entiendo que es una demostración académica.</span>
+        </label>
+
+        <button class="button" type="submit" disabled>Probar solicitud</button>
+        <p id="resultado" role="status" tabindex="-1"></p>
+        <noscript>Activa JavaScript para probar el formulario. El envío está deshabilitado.</noscript>
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <p class="wordmark">Vitania</p>
+        <p>Especialistas en cuidarte</p>
+      </div>
+      <div>
+        <h2>Ven a conocernos</h2>
+        <p>Avenida del Puerto, 148<br>46022 Valencia</p>
+        <a href="contacto.html">Contacto y cómo llegar</a>
+      </div>
+      <div>
+        <h2>Estamos cerca</h2>
+        <p><a href="tel:+34963000000">963 00 00 00</a><br><a href="mailto:info@vitania.es">info@vitania.es</a></p>
+        <p>L–V 8:00–21:00 · S 9:00–14:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Proyecto académico ASIR · Clínica ficticia</span>
+      <div>
+        <a href="legal.html">Aviso legal</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="cookies.html">Cookies</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
